@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rafael Chagas | Desenvolvimento, automação e dados</title>
-  <meta name="description" content="Estudante de Análise e Desenvolvimento de Sistemas procurando estágio. Projetos de API, automação de planilhas, análise de dados e sistemas web, todos publicados e com código aberto.">
+  <meta name="description" content="Desenvolvedor freelancer: sistemas web, APIs, automação de planilhas e análise de dados. Projetos publicados, com demonstração e código aberto.">
   <meta property="og:title" content="Rafael Chagas | Desenvolvimento, automação e dados">
-  <meta property="og:description" content="Projetos de API, automação, análise de dados e sistemas web.">
+  <meta property="og:description" content="Sistemas web, APIs, automação de planilhas e análise de dados sob encomenda.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta name="theme-color" content="#16161A">
@@ -32,9 +32,9 @@
     <section class="intro">
       <h1>Sistemas, automações e análise de dados.</h1>
       <p>
-        Estudo Análise e Desenvolvimento de Sistemas na Fatec São Caetano do Sul e moro em São Bernardo do Campo, SP. Procuro estágio em
-        desenvolvimento, automação ou dados. Trabalho com Python, SQL, JavaScript e TypeScript, e gosto de projeto que resolve um problema
-        concreto: uma planilha de fechamento que levava a tarde inteira, uma agenda que não deixa marcar dois clientes no mesmo horário.
+        Sou o Rafael, de São Bernardo do Campo (SP), e estudo Análise e Desenvolvimento de Sistemas na Fatec São Caetano. Faço sistemas
+        web, APIs, automação de planilhas e análise de dados, com Python, SQL, JavaScript e TypeScript. Pego trabalho freelance,
+        principalmente de negócio pequeno que ainda toca isso na mão.
       </p>
       <p class="intro-links">
         <a href="#projetos" class="button">Ver os projetos</a>
@@ -46,7 +46,7 @@
     <!-- Projetos -->
     <section id="projetos" class="projects">
       <h2>Projetos</h2>
-      <p class="section-note">Todos estão no ar e com o código aberto. As empresas são fictícias; o código e os dados de teste são de verdade.</p>
+      <p class="section-note">Cada projeto tem demonstração no ar e o código no GitHub. As empresas dos exemplos são inventadas.</p>
 
       <article class="project">
         <a href="https://api-almoxarifado.vercel.app/docs" class="shot" rel="noopener noreferrer" target="_blank">
@@ -56,13 +56,13 @@
           <p class="kind">API REST</p>
           <h3>API de almoxarifado</h3>
           <p>
-            Controle de estoque de uma empresa pequena: cadastro de produtos, entradas e saídas, alerta de estoque mínimo e relatórios.
-            Dá pra testar pela documentação interativa com as contas de demonstração.
+            Sistema de estoque para empresa pequena: cadastro de produtos, entradas e saídas, aviso de estoque mínimo e relatórios.
+            Dá pra testar na documentação interativa, com contas de demonstração.
           </p>
           <ul>
-            <li>Três perfis de acesso (admin, operador e leitura) com login por token JWT e senha com hash Argon2</li>
-            <li>O saldo nunca fica negativo, nem com duas saídas ao mesmo tempo. Tem teste disso no PostgreSQL</li>
-            <li>Migrations com Alembic, Docker e CI que roda os testes em SQLite e em PostgreSQL</li>
+            <li>Três níveis de acesso (admin, operador e só leitura), login com token JWT e senhas guardadas com Argon2</li>
+            <li>O saldo não fica negativo nem com duas saídas ao mesmo tempo, e isso tem teste rodando no PostgreSQL</li>
+            <li>Migrations com Alembic, Docker e testes automáticos no GitHub, em SQLite e em PostgreSQL</li>
           </ul>
           <p class="stack">Python · FastAPI · PostgreSQL · SQLAlchemy · Docker</p>
           <p class="links">
@@ -80,13 +80,13 @@
           <p class="kind">Automação de planilhas</p>
           <h3>Consolidador de planilhas de vendas</h3>
           <p>
-            Cada loja manda a planilha do mês de um jeito. O consolidador lê todas, corrige o que dá, separa o que não dá e devolve o
-            fechamento em Excel com resumo, gráfico e a lista das linhas descartadas com o motivo.
+            Cada loja manda a planilha do mês de um jeito. O programa lê todas, corrige o que dá, separa o que não dá e devolve um Excel
+            com o fechamento, um gráfico e a lista das linhas descartadas, cada uma com o motivo.
           </p>
           <ul>
-            <li>Acha o cabeçalho mesmo com título antes e entende colunas com nomes diferentes</li>
-            <li>Converte data e valor digitados como texto e confere se o total bate com quantidade x preço</li>
-            <li>Upload protegido contra arquivo falso, macro e zip bomb, com 72 testes</li>
+            <li>Encontra o cabeçalho mesmo com título antes e aceita nomes diferentes pra mesma coluna</li>
+            <li>Converte data e valor escritos como texto e confere se o total bate com quantidade x preço</li>
+            <li>Barra arquivo falso, macro e zip bomb no envio. São 72 testes automáticos</li>
           </ul>
           <p class="stack">Python · pandas · openpyxl · FastAPI</p>
           <p class="links">
@@ -104,13 +104,12 @@
           <p class="kind">Análise de dados</p>
           <h3>Quando o voo atrasa no Brasil</h3>
           <p>
-            Análise de 783 mil voos domésticos registrados pela ANAC em 12 meses. Voo das 22h atrasa cerca de 5 vezes mais que o das 6h, e
-            boa parte da diferença entre as empresas vem de Guarulhos.
+            Análise de 783 mil voos domésticos da ANAC em 12 meses. Os voos das 22h atrasam cerca de 5 vezes mais que os das 6h, e boa
+            parte da diferença entre as companhias vem de Guarulhos.
           </p>
           <ul>
-            <li>Limpeza e análises em SQL no DuckDB, com o motivo de cada linha descartada</li>
-            <li>Relatório com gráficos, recomendações e as limitações dos dados</li>
-            <li>Testes da limpeza com uma amostra que cobre os casos problemáticos</li>
+            <li>Limpeza e consultas em SQL com DuckDB, guardando o motivo de cada linha descartada</li>
+            <li>Relatório com gráficos, recomendações e o que os dados não conseguem dizer</li>
           </ul>
           <p class="stack">SQL · DuckDB · Python · matplotlib</p>
           <p class="links">
@@ -132,9 +131,9 @@
             atendido e edita serviços, preços e horário de funcionamento.
           </p>
           <ul>
-            <li>Uma regra no próprio banco impede dois agendamentos no mesmo horário, mesmo que dois clientes confirmem ao mesmo tempo</li>
-            <li>Cada barbearia só enxerga os próprios dados (Row Level Security, testado simulando outro usuário)</li>
-            <li>Tem conta de demonstração que volta ao original toda madrugada</li>
+            <li>O próprio banco recusa dois agendamentos no mesmo horário, mesmo se dois clientes confirmarem juntos</li>
+            <li>Cada barbearia vê só os próprios dados (Row Level Security, testado como se fosse outro usuário)</li>
+            <li>A conta de demonstração volta ao estado original toda madrugada</li>
           </ul>
           <p class="stack">Next.js · TypeScript · Supabase · PostgreSQL</p>
           <p class="links">
@@ -155,9 +154,9 @@
             Loja de uma torrefação de café com página de produto, carrinho, cálculo de frete e pagamento pelo Stripe, em modo de teste.
           </p>
           <ul>
-            <li>O preço é sempre calculado no servidor. Mexer no carrinho pelo navegador não muda o valor cobrado</li>
-            <li>Confirmação de pagamento por webhook com verificação de assinatura</li>
-            <li>22 testes automatizados, incluindo tentativa de fraude no preço</li>
+            <li>O preço é calculado no servidor, então mexer no carrinho pelo navegador não muda o valor cobrado</li>
+            <li>O pagamento só é confirmado por webhook com a assinatura verificada</li>
+            <li>22 testes automáticos, um deles tenta fraudar o preço</li>
           </ul>
           <p class="stack">Next.js · TypeScript · Stripe</p>
           <p class="links">
@@ -179,9 +178,9 @@
             quando precisa de uma pessoa.
           </p>
           <ul>
-            <li>A IA só responde com base nas informações da clínica e diz quando não sabe, em vez de inventar</li>
-            <li>Sem chave de IA, funciona com busca local. A demonstração roda assim, sem custo</li>
-            <li>Webhook do WhatsApp com verificação de assinatura e 43 testes</li>
+            <li>A IA responde só com o que está cadastrado da clínica e avisa quando não sabe, em vez de inventar</li>
+            <li>Sem chave de IA, usa busca local. É assim que a demonstração roda, sem custo</li>
+            <li>Webhook do WhatsApp com assinatura verificada e 43 testes</li>
           </ul>
           <p class="stack">Python · FastAPI · API do Claude · WhatsApp Cloud API</p>
           <p class="links">
@@ -199,12 +198,12 @@
           <p class="kind">Coleta de dados e painel</p>
           <h3>Quanto tá a gasolina?</h3>
           <p>
-            Baixa a pesquisa semanal de preços da ANP, que sai em planilhas, e transforma num painel com o preço dos combustíveis em
-            385 cidades, histórico e se compensa abastecer com etanol.
+            Baixa a pesquisa semanal de preços da ANP, que vem em planilhas, e mostra num painel o preço dos combustíveis em 385 cidades,
+            o histórico e se compensa abastecer com etanol.
           </p>
           <ul>
-            <li>Atualiza sozinho duas vezes por semana pelo GitHub Actions</li>
-            <li>Lida com planilhas com nome fora do padrão e valida cada linha antes de publicar</li>
+            <li>Roda sozinho duas vezes por semana no GitHub Actions e publica quando a ANP solta dado novo</li>
+            <li>Aceita planilhas com nome fora do padrão e valida cada linha antes de publicar</li>
           </ul>
           <p class="stack">Python · GitHub Actions · JavaScript</p>
           <p class="links">
@@ -222,11 +221,11 @@
           <p class="kind">Landing page</p>
           <h3>Mesa14</h3>
           <p>
-            Página de venda de um cardápio digital por QR Code, escrita pra dono de restaurante pequeno, com formulário de contato.
+            Página de venda de um cardápio digital com QR Code, feita pra dono de restaurante pequeno, com formulário de contato.
           </p>
           <ul>
-            <li>HTML e Tailwind, sem framework, carrega rápido no celular</li>
-            <li>Formulário com validação e proteção contra robô</li>
+            <li>HTML e Tailwind, sem framework, e carrega rápido no celular</li>
+            <li>O formulário valida os campos e tem proteção contra robô</li>
           </ul>
           <p class="stack">HTML · Tailwind CSS · JavaScript</p>
           <p class="links">
@@ -242,16 +241,15 @@
       <h2>Como trabalho</h2>
       <div class="process-body">
         <p>
-          Antes de escrever código, eu entendo o que precisa ser resolvido e mando uma proposta por escrito com o que entra, o prazo e
-          o valor. Se algo mudar no caminho, a gente combina antes.
+          Primeiro a gente conversa sobre o problema. Depois eu mando uma proposta por escrito com o que entra, o prazo e o valor. Se
+          algo mudar no meio do caminho, a gente conversa antes de eu mexer.
         </p>
         <p>
-          Durante o projeto você acompanha por um link de teste, não só no final. No fim, o código fica no seu GitHub, com um README
-          explicando como rodar e publicar, pra você não depender de mim.
+          Você acompanha por um link de teste enquanto eu faço. No fim, o código fica no seu GitHub com um README explicando como
+          rodar e publicar, e você não depende de mim pra manter.
         </p>
         <p>
-          Segurança não fica pra depois: validação de dados no servidor, permissões no banco e testes automatizados fazem parte de todos os
-          projetos acima.
+          Validação no servidor, permissão no banco e testes automáticos entram em todo projeto.
         </p>
       </div>
     </section>
@@ -259,7 +257,7 @@
     <!-- Contato -->
     <section id="contato" class="contact">
       <h2>Contato</h2>
-      <p>Pra uma vaga de estágio ou pra um projeto, pode me chamar por aqui.</p>
+      <p>Tem uma planilha que dá trabalho demais ou um sistema pequeno pra tirar do papel? Me chama por aqui.</p>
       <p class="contact-links">
         <a href="https://wa.me/5511959679219?text=Oi%20Rafael%2C%20vi%20seu%20portf%C3%B3lio" class="button" rel="noopener noreferrer" target="_blank">WhatsApp</a>
         <a href="mailto:chagas.rafa@proton.me" class="button button-line">chagas.rafa@proton.me</a>
